@@ -1,0 +1,5 @@
+Material_ID,M_Type,M_Name,Importer_ID,Amount_InPckg,Image,Units,Price
+1,Древесина,Дубовая доска,1,10,dub.jpg,м³,5000
+2,Полимеры,ПВХ основа,2,20,pvh.jpg,кг,150
+3,Химия,Защитный лак,3,5,lak.jpg,л,800
+4,Клей,Монтажный клей,2,15,kley.jpg,кг,300

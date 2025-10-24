@@ -1,0 +1,13 @@
+tests/
+├── unit/
+│   ├── test_database.py
+│   ├── test_auth.py
+│   ├── test_partners.py
+│   ├── test_requests.py
+│   └── conftest.py
+├── integration/
+│   ├── test_ui_flows.py
+│   └── test_business_logic.py
+└── fixtures/
+    ├── test_data.sql
+    └── mock_data.json

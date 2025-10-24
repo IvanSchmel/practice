@@ -1,0 +1,4 @@
+Art_ID,P_Type,P_Name,Descrption,Image,Min_Price,W_Netto,W_Brutto,Certificate,Standart_No,Made_Time,Prod_Price,Department_ID,Empl_Amount
+1,Ламинат,Ламинат "Премиум",Высококачественный ламинат,lam_prem.jpg,1500,8,9,cert1.pdf,ГОСТ 12345,2024-01-15 10:00:00,1200,1,5
+2,Паркет,Паркет "Дуб",Натуральный дубовый паркет,park_du.jpg,3000,12,14,cert2.pdf,ГОСТ 23456,2024-01-20 14:30:00,2500,1,3
+3,Линолеум,Линолеум "Комфорт",Влагостойкий линолеум,lin_komf.jpg,800,6,7,cert3.pdf,ГОСТ 34567,2024-01-25 09:15:00,600,1,4
